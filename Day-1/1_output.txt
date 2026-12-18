@@ -1,0 +1,7 @@
+Artificial Intelligence (AI) is a technology that enables machines and computers to think, learn, and perform tasks like humans.
+
+AI helps computers understand information, solve problems, answer questions, recognize images, and make decisions.
+
+Examples of AI include ChatGPT, Google Assistant, self-driving cars, and facial recognition systems.
+
+In simple words, AI makes machines smart enough to perform tasks that normally require human intelligence.

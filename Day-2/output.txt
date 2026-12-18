@@ -1,0 +1,91 @@
+SUPPORT TICKET CLASSIFIER
+Model: openai/gpt-oss-120b
+Temperature: 0
+
+========== ZERO-SHOT TEST ==========
+
+Ticket 1: Payment was deducted twice from my bank account.
+Expected: Billing
+Predicted: Billing
+
+Ticket 2: The website is not opening. It shows an error.
+Expected: Technical
+Predicted: Technical
+
+Ticket 3: I forgot my password and cannot log in.
+Expected: Account
+Predicted: Account
+
+Ticket 4: I want a refund for my cancelled order.
+Expected: Billing
+Predicted: Billing
+
+Ticket 5: How can I contact customer support?
+Expected: General
+Predicted: General
+
+Routing Score: 5 / 5
+Valid JSON Score: 5 / 5
+
+========== FEW-SHOT TEST ==========
+
+Ticket 1: Payment was deducted twice from my bank account.
+Expected: Billing
+Predicted: Billing
+
+Ticket 2: The website is not opening. It shows an error.
+Expected: Technical
+Predicted: Technical
+
+Ticket 3: I forgot my password and cannot log in.
+Expected: Account
+Predicted: Account
+
+Ticket 4: I want a refund for my cancelled order.
+Expected: Billing
+Predicted: Billing
+
+Ticket 5: How can I contact customer support?
+Expected: General
+Predicted: General
+
+Routing Score: 5 / 5
+Valid JSON Score: 5 / 5
+
+========== ISON TEST ==========
+
+Ticket 1: Payment was deducted twice from my bank account.
+Expected: Billing
+Predicted: Billing
+
+Ticket 2: The website is not opening. It shows an error.
+Expected: Technical
+Predicted: Technical
+
+Ticket 3: I forgot my password and cannot log in.
+Expected: Account
+Predicted: Account
+
+Ticket 4: I want a refund for my cancelled order.
+Expected: Billing
+Predicted: Billing
+
+Ticket 5: How can I contact customer support?
+Expected: General
+Predicted: General
+
+Routing Score: 5 / 5
+Valid JSON Score: 5 / 5
+
+========== FINAL REPORT ==========
+
+Zero-shot routing: 5 / 5
+Few-shot routing: 5 / 5
+ISON routing: 5 / 5
+
+Zero-shot JSON: 5 / 5
+Few-shot JSON: 5 / 5
+ISON valid responses: 5 / 5
+
+Limitation:
+The model may misunderstand unclear or complex tickets.

@@ -1,0 +1,8 @@
+Call 1 (List):
+A Python list is a collection of items stored in a single variable.
+Example: [10, 20, 30, 40]
+
+Call 2 (Dictionary):
+A Python dictionary stores data in key-value pairs.
+Example: {"name": "John", "age": 20}
+

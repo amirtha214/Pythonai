@@ -1,0 +1,14 @@
+Status Code: 200
+
+Artificial Intelligence (AI) is a technology that enables computers and machines to perform tasks that normally require human intelligence.
+
+AI helps machines learn from data, understand information, solve problems, make decisions, and answer questions.
+
+Examples of Artificial Intelligence:
+1. ChatGPT – Answers questions and generates text.
+2. Google Assistant – Understands voice commands.
+3. Self-driving cars – Detect roads and obstacles.
+4. Face Recognition – Identifies people using their faces.
+5. Recommendation Systems – Suggests videos and products.
+
+In simple words, Artificial Intelligence makes machines smart enough to perform tasks like humans.

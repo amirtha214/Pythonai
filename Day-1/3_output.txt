@@ -1,0 +1,11 @@
+Chat Turn 1:
+apple
+milk
+rice
+maggi
+mushroom
+
+Chat Turn 2 (remembers Turn 1):
+milk
+maggi
+mushroom
